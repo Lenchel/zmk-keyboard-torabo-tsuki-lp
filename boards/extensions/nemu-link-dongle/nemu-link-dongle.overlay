@@ -1,7 +1,11 @@
 #include <dt-bindings/zmk/input_transform.h>
 #include <input/processors.dtsi>
+<input_processors/zmk-input-processor-pointer-settings.dtsi>
 #include <nemu-link-full-scan.dtsi>
 #include "../../shields/torabo_tsuki_lp/torabo_tsuki_lp_layouts.dtsi"
+#include "../../../boards/shields/torabo_tsuki/torabo_tsuki_encoder_sources.dtsi"
+#include "../../../boards/shields/torabo_tsuki/torabo_tsuki_behaviors.dtsi"
+#include "../../../boards/shields/torabo_tsuki/torabo_tsuki_input_processor.dtsi"
 #include "../../shields/torabo_tsuki_lp/torabo_tsuki_lp_layout_transforms.dtsi"
 #include "../../shields/torabo_tsuki_lp/torabo_tsuki_lp_shared_settings.dtsi"
 
@@ -9,9 +13,22 @@
     chosen {
         zmk,physical-layout = &physical_layout_l;
     };
-
     nemu_link {
         compatible = "sekigon,nemu-link-radio";
     };
-
+    split_inputs {
+        #address-cells = <1>;
+        #size-cells = <0>;
+        trackball_input_split: trackball_input_split@0 {
+            compatible = "zmk,input-split";
+            reg = <0>;
+        };
+    };
+    trackball_input_listener: trackball_input_listener {
+        compatible = "zmk,input-listener";
+        device = <&trackball_input_split>;
+        status = "okay";
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
+                            &dynamic_processor>;
+    };
 };
