@@ -215,49 +215,33 @@
     macro_slot0: macro_slot0 {
         compatible = "sekigon,dynamic-behavior-macro";
         #binding-cells = <0>;
-        slot-index = <0>;
-        target-role = "keyboard-right";
     };
     macro_slot1: macro_slot1 {
         compatible = "sekigon,dynamic-behavior-macro";
         #binding-cells = <0>;
-        slot-index = <1>;
-        target-role = "keyboard-right";
     };
     macro_slot2: macro_slot2 {
         compatible = "sekigon,dynamic-behavior-macro";
         #binding-cells = <0>;
-        slot-index = <2>;
-        target-role = "keyboard-right";
     };
     macro_slot3: macro_slot3 {
         compatible = "sekigon,dynamic-behavior-macro";
         #binding-cells = <0>;
-        slot-index = <3>;
-        target-role = "keyboard-right";
     };
     macro_slot4: macro_slot4 {
         compatible = "sekigon,dynamic-behavior-macro";
         #binding-cells = <0>;
-        slot-index = <4>;
-        target-role = "keyboard-right";
     };
     macro_slot5: macro_slot5 {
         compatible = "sekigon,dynamic-behavior-macro";
         #binding-cells = <0>;
-        slot-index = <5>;
-        target-role = "keyboard-right";
     };
     macro_slot6: macro_slot6 {
         compatible = "sekigon,dynamic-behavior-macro";
         #binding-cells = <0>;
-        slot-index = <6>;
-        target-role = "keyboard-right";
     };
     macro_slot7: macro_slot7 {
         compatible = "sekigon,dynamic-behavior-macro";
         #binding-cells = <0>;
-        slot-index = <7>;
-        target-role = "keyboard-right";
     };
 };
