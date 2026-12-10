@@ -26,7 +26,11 @@
         compatible = "zmk,input-listener";
         device = <&trackball_input_split>;
         status = "okay";
+#if defined(CONFIG_ZMK_DYNAMIC_SETTINGS)
         input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
                             &dynamic_processor>;
+#else
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
+#endif
     };
 };
