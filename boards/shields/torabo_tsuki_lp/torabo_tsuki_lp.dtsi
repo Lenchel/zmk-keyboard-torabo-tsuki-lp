@@ -3,6 +3,7 @@
 #include "torabo_tsuki_lp_layouts.dtsi"
 #include "torabo_tsuki_lp_layout_transforms.dtsi"
 #include "torabo_tsuki_lp_shared_settings.dtsi"
+#include "torabo_tsuki_lp_behaviors.dtsi"
 
 / {
     chosen {
