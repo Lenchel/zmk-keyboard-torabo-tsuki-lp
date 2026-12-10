@@ -59,78 +59,79 @@
         slot-index = <7>;
         target-role = "keyboard-right";
     };
-    combo_slot1: combo_slot8 {
+
+    combo_slot8: combo_slot8 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <8>;
         target-role = "keyboard-right";
     };
 
-    combo_slot2: combo_slot9 {
+    combo_slot9: combo_slot9 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <9>;
         target-role = "keyboard-right";
     };
 
-    combo_slot3: combo_slot10 {
+    combo_slot10: combo_slot10 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <10>;
         target-role = "keyboard-right";
     };
 
-    combo_slot4: combo_slot11 {
+    combo_slot11: combo_slot11 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <11>;
         target-role = "keyboard-right";
     };
 
-    combo_slot5: combo_slot12 {
+    combo_slot12: combo_slot12 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <12>;
         target-role = "keyboard-right";
     };
 
-    combo_slot6: combo_slot13 {
+    combo_slot13: combo_slot13 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <13>;
         target-role = "keyboard-right";
     };
 
-    combo_slot7: combo_slot14 {
+    combo_slot14: combo_slot14 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <14>;
         target-role = "keyboard-right";
     };
-    combo_slot1: combo_slot15 {
+    combo_slot15: combo_slot15 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <15>;
         target-role = "keyboard-right";
     };
 
-    combo_slot2: combo_slot16 {
+    combo_slot16: combo_slot16 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <16>;
         target-role = "keyboard-right";
     };
 
-    combo_slot3: combo_slot17 {
+    combo_slot17: combo_slot17 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <17>;
         target-role = "keyboard-right";
     };
 
-    combo_slot4: combo_slot18 {
+    combo_slot18: combo_slot18 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <18>;
         target-role = "keyboard-right";
     };
 
-    combo_slot5: combo_slot19 {
+    combo_slot19: combo_slot19 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <19>;
         target-role = "keyboard-right";
     };
 
-    combo_slot6: combo_slot20 {
+    combo_slot20: combo_slot20 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <20>;
         target-role = "keyboard-right";
