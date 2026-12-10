@@ -69,6 +69,8 @@
 
     nemu_link {
         compatible = "sekigon,nemu-link-radio";
+        source-0-switch-positions = <13 14>; /* ID=0（左手）の Q と W */
+        source-1-switch-positions = <21 22>; /* ID=1（右手）の O と P */
     };
 };
 &pinctrl {
