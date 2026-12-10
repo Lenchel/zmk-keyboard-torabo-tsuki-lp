@@ -108,10 +108,14 @@ include:
   #
   # settings reset
   #
+  #
+  # settings reset
+  #
   - board: bmp_boost
     shield: settings_reset
     artifact-name: torabo_tsuki_lp_settings_reset
 
   - board: nemu-link-dongle
     shield: settings_reset
+    snippet: dynamic-settings
     artifact-name: torabo_tsuki_lp_nemu_link_dongle_settings_reset
