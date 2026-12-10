@@ -6,6 +6,8 @@
         compatible = "sekigon,dynamic-macro-manager";
     };
 
+ /* ================= Combo (20 slots) ================= */
+
     bt_clear: bt_clear {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <0>;
@@ -131,6 +133,130 @@
     combo_slot6: combo_slot20 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <20>;
+        target-role = "keyboard-right";
+    };
+
+    /* ================= Tap Dance (12 slots) ================= */
+    td_slot0: td_slot0 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <0>;
+        target-role = "keyboard-right";
+    };
+    td_slot1: td_slot1 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <1>;
+        target-role = "keyboard-right";
+    };
+    td_slot2: td_slot2 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <2>;
+        target-role = "keyboard-right";
+    };
+    td_slot3: td_slot3 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <3>;
+        target-role = "keyboard-right";
+    };
+    td_slot4: td_slot4 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <4>;
+        target-role = "keyboard-right";
+    };
+    td_slot5: td_slot5 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <5>;
+        target-role = "keyboard-right";
+    };
+    td_slot6: td_slot6 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <6>;
+        target-role = "keyboard-right";
+    };
+    td_slot7: td_slot7 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <7>;
+        target-role = "keyboard-right";
+    };
+    td_slot8: td_slot8 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <8>;
+        target-role = "keyboard-right";
+    };
+    td_slot9: td_slot9 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <9>;
+        target-role = "keyboard-right";
+    };
+    td_slot10: td_slot10 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <10>;
+        target-role = "keyboard-right";
+    };
+    td_slot11: td_slot11 {
+        compatible = "sekigon,dynamic-behavior-tap-dance";
+        #binding-cells = <0>;
+        slot-index = <11>;
+        target-role = "keyboard-right";
+    };
+
+    /* ================= Macro (8 slots) ================= */
+    macro_slot0: macro_slot0 {
+        compatible = "sekigon,dynamic-behavior-macro";
+        #binding-cells = <0>;
+        slot-index = <0>;
+        target-role = "keyboard-right";
+    };
+    macro_slot1: macro_slot1 {
+        compatible = "sekigon,dynamic-behavior-macro";
+        #binding-cells = <0>;
+        slot-index = <1>;
+        target-role = "keyboard-right";
+    };
+    macro_slot2: macro_slot2 {
+        compatible = "sekigon,dynamic-behavior-macro";
+        #binding-cells = <0>;
+        slot-index = <2>;
+        target-role = "keyboard-right";
+    };
+    macro_slot3: macro_slot3 {
+        compatible = "sekigon,dynamic-behavior-macro";
+        #binding-cells = <0>;
+        slot-index = <3>;
+        target-role = "keyboard-right";
+    };
+    macro_slot4: macro_slot4 {
+        compatible = "sekigon,dynamic-behavior-macro";
+        #binding-cells = <0>;
+        slot-index = <4>;
+        target-role = "keyboard-right";
+    };
+    macro_slot5: macro_slot5 {
+        compatible = "sekigon,dynamic-behavior-macro";
+        #binding-cells = <0>;
+        slot-index = <5>;
+        target-role = "keyboard-right";
+    };
+    macro_slot6: macro_slot6 {
+        compatible = "sekigon,dynamic-behavior-macro";
+        #binding-cells = <0>;
+        slot-index = <6>;
+        target-role = "keyboard-right";
+    };
+    macro_slot7: macro_slot7 {
+        compatible = "sekigon,dynamic-behavior-macro";
+        #binding-cells = <0>;
+        slot-index = <7>;
         target-role = "keyboard-right";
     };
 };
