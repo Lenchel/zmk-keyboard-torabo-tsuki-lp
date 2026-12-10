@@ -21,114 +21,114 @@
     combo_slot1: combo_slot1 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <1>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot2: combo_slot2 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <2>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot3: combo_slot3 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <3>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot4: combo_slot4 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <4>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot5: combo_slot5 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <5>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot6: combo_slot6 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <6>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot7: combo_slot7 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <7>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot8: combo_slot8 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <8>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot9: combo_slot9 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <9>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot10: combo_slot10 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <10>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot11: combo_slot11 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <11>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot12: combo_slot12 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <12>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot13: combo_slot13 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <13>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot14: combo_slot14 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <14>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     combo_slot15: combo_slot15 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <15>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot16: combo_slot16 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <16>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot17: combo_slot17 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <17>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot18: combo_slot18 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <18>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     combo_slot19: combo_slot19 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <19>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     /* ================= Tap Dance (12 slots) ================= */
@@ -136,73 +136,73 @@
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <0>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot1: td_slot1 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <1>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot2: td_slot2 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <2>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot3: td_slot3 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <3>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot4: td_slot4 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <4>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot5: td_slot5 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <5>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot6: td_slot6 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <6>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot7: td_slot7 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <7>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot8: td_slot8 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <8>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot9: td_slot9 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <9>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot10: td_slot10 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <10>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
     td_slot11: td_slot11 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
         #binding-cells = <0>;
         slot-index = <11>;
-        target-role = "keyboard-right";
+        target-role = "keyboard-left";
     };
 
     /* ================= Macro (8 slots) ================= */
