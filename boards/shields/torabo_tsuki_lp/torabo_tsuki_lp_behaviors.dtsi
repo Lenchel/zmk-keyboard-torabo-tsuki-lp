@@ -131,12 +131,6 @@
         target-role = "keyboard-right";
     };
 
-    combo_slot20: combo_slot20 {
-        compatible = "sekigon,dynamic-combo-slot";
-        slot-index = <20>;
-        target-role = "keyboard-right";
-    };
-
     /* ================= Tap Dance (12 slots) ================= */
     td_slot0: td_slot0 {
         compatible = "sekigon,dynamic-behavior-tap-dance";
