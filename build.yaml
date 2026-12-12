@@ -18,7 +18,7 @@ include:
   - board: bmp_boost
     shield: torabo_tsuki_lp_right
     snippet: >-
-      studio-rpc-usb-uart split-central dynamic-settings
+      studio-rpc-usb-uart split-central dynamic-settings input-path-hires-dial-receive-from-left
       hardware-trackball input-path-trackball-local-right settings-trackball-right settings-paw3222-right
     # input-path-hires-dial-receive-from-left settings-hires-dial-left
     # input-path-trackpad-mini-receive-from-left settings-trackpad-mini-left
@@ -30,7 +30,7 @@ include:
 
   - board: nemu-link-dongle
     snippet: >-
-      studio-rpc-usb-uart dynamic-settings
+      studio-rpc-usb-uart dynamic-settings input-path-hires-dial-receive-from-left
       input-path-trackball-receive-from-right settings-trackball-right
     # input-path-hires-dial-receive-from-left settings-hires-dial-left
     # input-path-trackpad-mini-receive-from-left settings-trackpad-mini-left
