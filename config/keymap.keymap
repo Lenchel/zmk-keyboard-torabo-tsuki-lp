@@ -4,7 +4,10 @@
 #include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
 #include <behaviors/nemu_link.dtsi>
+
+#if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 #include <behaviors/hires_dial.dtsi>
+#endif
 
 / {
     keymap {
@@ -175,3 +178,4 @@
 &{/keymap/layer_6} {
     sensor-bindings = <&none &none &none>;
 };
+#endif
