@@ -14,6 +14,7 @@
         sensor-index = <0>;
         input-mode = "tick";
         target-role = "keyboard-left";
+        status = "disabled";
     };
 
     pointer_encoder_y: pointer_encoder_y {
@@ -24,6 +25,7 @@
         sensor-index = <1>;
         input-mode = "tick";
         target-role = "keyboard-left";
+        status = "disabled";
     };
 #if defined(TORABO_TSUKI_LP_DYNAMIC_HIRES_DIAL_SETTINGS)
     hires_dial_source: hires_dial_source {
@@ -31,7 +33,7 @@
         source-name = "hires-dial";
         label = "HIRES Dial";
         sensor = <&dynamic_hires_dial_sensor>;
-        sensor-index = <2>;
+        sensor-index = <0>;
         input-unit = "microdegree";
 #if defined(TORABO_TSUKI_LP_HIRES_DIAL_RIGHT)
         target-role = "keyboard-right";
