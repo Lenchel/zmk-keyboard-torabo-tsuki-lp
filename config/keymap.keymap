@@ -128,28 +128,10 @@
 };
 
 #if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
-
-/* &none を sensor-bindings で使えるようにする必須設定 */
 &none {
     #sensor-binding-cells = <0>;
 };
 
-/* ラベル参照(&)ではなくルートノード経由で上書き（読み込み順エラーを回避） */
-&{/} {
-    pointer_encoder_x {
-        status = "disabled";
-    };
-
-    pointer_encoder_y {
-        status = "disabled";
-    };
-
-    hires_dial_source {
-        sensor-index = <0>;
-    };
-};
-
-/* ダイヤルを sensor-index 0（1番目）として各レイヤーに割り当て */
 &{/keymap/layer_0} {
     sensor-bindings = <&hires_dial_scroll 1 1>;
 };
