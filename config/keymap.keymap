@@ -129,6 +129,11 @@
 
 #if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 
+/* &none を sensor-bindings で使えるようにする必須設定 */
+&none {
+    #sensor-binding-cells = <0>;
+};
+
 /* ラベル参照(&)ではなくルートノード経由で上書き（読み込み順エラーを回避） */
 &{/} {
     pointer_encoder_x {
