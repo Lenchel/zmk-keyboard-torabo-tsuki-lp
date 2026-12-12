@@ -34,9 +34,9 @@
             bindings = <
 &none      &none      &none     &none     &none     &none                                                                 &none         &none      &none      &none     &none     &none
 &kp ESC    &kp N1     &kp N2    &kp N3    &kp N4    &kp N5                                                                &kp N6        &kp N7     &kp N8     &kp N9    &kp N0    &kp BSLH
-&none      &kp F1     &kp F2    &kp F3    &kp F4    &kp F5       &none                       &none                      &trans        &kp HOME   &kp UP     &kp END   &trans    &trans
-&kp LSHFT  &kp F6     &kp F7    &kp F8    &kp F9    &kp F10      &trans                      &trans                     &trans        &kp LEFT   &kp DOWN   &kp RIGHT &trans    &kp RSHFT
-&kp LCTRL  &kp F11    &trans    &trans    &trans    &trans       &none                       &trans                     &trans        &trans     &trans     &trans    &trans    &kp RCTRL
+&none      &kp F1     &kp F2    &kp F3    &kp F4    &kp F5       &none                       &none                      &kp HOME      &kp UP     &kp END    &trans    &trans    &trans
+&kp LSHFT  &kp F6     &kp F7    &kp F8    &kp F9    &kp F10      &trans                      &kp LEFT                   &kp DOWN      &kp RIGHT  &trans     &trans    &trans    &kp RSHFT
+&kp LCTRL  &kp F11    &kp F12   &trans    &trans    &trans       &none                       &trans                     &trans        &trans     &trans     &trans    &trans    &kp RCTRL
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
@@ -97,10 +97,10 @@
         layer_5 {
             bindings = <
 &none      &none      &none     &none     &none     &none                                                                 &none         &none      &none      &none     &none     &none
-&trans     &kp EXCL   &kp AT    &kp HASH  &kp DLLR  &kp CARET                                                             &kp CARET     &kp AMPS   &kp ASTRK  &kp LPAR  &kp RPAR  &kp PIPE
+&trans     &kp EXCL   &kp AT    &kp HASH  &kp DLLR  &kp PRCNT                                                             &kp CARET     &kp AMPS   &kp ASTRK  &kp LPAR  &kp RPAR  &kp PIPE
 &kp LC(Q)  &kp LC(A)  &kp LC(S) &kp LC(D) &kp LC(F) &kp LC(U)    &none                       &none                      &kp BSPC      &kp DEL    &kp UP     &none     &none     &trans
 &kp LSHFT  &kp LC(Z)  &kp LC(X) &kp LC(C) &kp LC(V) &kp LC(B)    &kp LC(V)                   &trans                     &none         &kp LEFT   &kp DOWN   &kp RIGHT &none     &none
-&kp LCTRL  &trans     &trans    &trans    &kp LC(LS(R)) &kp LC(LS(T)) &kp LC(LS(V))            &trans                     &trans        &trans     &none      &none     &out OUT_USB &nl_mode 2
+&kp LCTRL  &trans     &trans    &trans    &kp LC(LS(R)) &kp LC(LS(T)) &kp LC(LS(V))        &trans                     &trans        &trans     &none      &none     &out OUT_USB &nl_mode 2
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
