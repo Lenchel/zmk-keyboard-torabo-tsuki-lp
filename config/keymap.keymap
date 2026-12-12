@@ -175,4 +175,3 @@
 &{/keymap/layer_6} {
     sensor-bindings = <&none &none &none>;
 };
-#endif
