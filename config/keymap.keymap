@@ -6,7 +6,7 @@
 #include <behaviors/nemu_link.dtsi>
 
 #if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
-#include <behaviors/hires_dial.dtsi>
+include <behaviors/hires_dial.dtsi>
 #endif
 
 / {
