@@ -4,7 +4,6 @@
     dynamic_encoder_behavior: dynamic_encoder_behavior {
         compatible = "sekigon,dynamic-behavior-runtime-encoder";
         #binding-cells = <0>;
-        status = "disabled";
     };
 
     pointer_encoder_x: pointer_encoder_x {
@@ -26,7 +25,6 @@
         sensor-index = <1>;
         input-mode = "tick";
         target-role = "keyboard-left";
-        status = "disabled";
     };
 #if defined(TORABO_TSUKI_LP_DYNAMIC_HIRES_DIAL_SETTINGS)
     hires_dial_source: hires_dial_source {
