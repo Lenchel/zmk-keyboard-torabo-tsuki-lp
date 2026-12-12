@@ -159,4 +159,11 @@
 &{/keymap/layer_6} {
     sensor-bindings = <&none &none &none>;
 };
+
+/* 標準の hires_dial.dtsi が作る sensor-index=0 の競合を解消 */
+&{/} {
+    hires_dial_source: hires_dial_source {
+        sensor-index = <2>;
+    };
+};
 #endif
