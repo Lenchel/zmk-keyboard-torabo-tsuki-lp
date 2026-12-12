@@ -128,42 +128,47 @@
 };
 
 #if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
-&none {
-    #sensor-binding-cells = <0>;
+
+/* 競合する擬似エンコーダ（pointer-x / pointer-y）を無効化 */
+&pointer_encoder_x {
+    status = "disabled";
 };
 
+&pointer_encoder_y {
+    status = "disabled";
+};
+
+/* hires_dial_source を仕様通り sensor-index = 0 に設定 */
+&hires_dial_source {
+    sensor-index = <0>;
+};
+
+/* ダイヤルを sensor-index 0（1番目）として各レイヤーに割り当て */
 &{/keymap/layer_0} {
-    sensor-bindings = <&none &none &hires_dial_scroll 1 1>;
+    sensor-bindings = <&hires_dial_scroll 1 1>;
 };
 
 &{/keymap/layer_1} {
-    sensor-bindings = <&none &none &hires_dial_hscroll 1 1>;
+    sensor-bindings = <&hires_dial_hscroll 1 1>;
 };
 
 &{/keymap/layer_2} {
-    sensor-bindings = <&none &none &none>;
+    sensor-bindings = <&none>;
 };
 
 &{/keymap/layer_3} {
-    sensor-bindings = <&none &none &none>;
+    sensor-bindings = <&none>;
 };
 
 &{/keymap/layer_4} {
-    sensor-bindings = <&none &none &none>;
+    sensor-bindings = <&none>;
 };
 
 &{/keymap/layer_5} {
-    sensor-bindings = <&none &none &none>;
+    sensor-bindings = <&none>;
 };
 
 &{/keymap/layer_6} {
-    sensor-bindings = <&none &none &none>;
-};
-
-/* 標準の hires_dial.dtsi が作る sensor-index=0 の競合を解消 */
-&{/} {
-    hires_dial_source: hires_dial_source {
-        sensor-index = <2>;
-    };
+    sensor-bindings = <&none>;
 };
 #endif
