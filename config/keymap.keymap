@@ -83,7 +83,7 @@
 &none      &none      &none     &none     &none     &none                                                                 &none         &none      &none      &none     &none     &none
 &nl_mode 2 &kp KP_DOT &kp KP_N7 &kp KP_N8 &kp KP_N9 &none                                                                 &kp KP_NUM    &kp KP_N7  &kp KP_N8  &kp KP_N9 &kp KP_DOT &none
 &kp COLON  &kp KP_MINUS &kp KP_N4 &kp KP_N5 &kp KP_N6 &kp KP_SLASH &none                     &none                      &kp KP_SLASH  &kp KP_N4  &kp KP_N5  &kp KP_N6 &kp KP_SLASH &kp COLON
-&kp LSHFT  &kp KP_PLUS &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_MULTIPLY &lt 6 SPACE             &mt LSHFT RET              &kp KP_MULTIPLY &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_MULTIPLY &kp RSHFT
+&kp LSHFT  &kp KP_PLUS &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_MULTIPLY &lt 6 SPACE            &mt LSHFT RET              &kp KP_MULTIPLY &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_MULTIPLY &kp RSHFT
 &kp LCTRL  &none      &kp KP_N0 &kp KP_DOT &mo 1    &mo 4        &lt 6 SPACE                 &mt LSHFT RET              &kp KP_N0     &trans     &none      &none     &none      &kp RCTRL
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
@@ -116,4 +116,47 @@
 &kp BSPC   &kp LALT   &kp LC(PG_UP) &kp LC(PG_DN) &kp LC(LS(V)) &kp LA(RET)                                          &none         &none      &none      &none     &none     &none
 &kp TAB    &kp LC(A)  &kp LC(S) &kp LC(D) &kp LC(F) &kp LC(U)    &none                       &none                      &none         &none      &none      &none     &none     &none
 &kp LSHFT  &kp LC(Z)  &kp LC(X) &kp LC(C) &kp LC(V) &kp LC(B)    &none                       &none                      &none         &none      &none      &none     &none     &none
-&kp LCTRL  &none      &none     &none     &
+&kp LCTRL  &none      &none     &none     &kp LC(LS(R)) &kp LC(LS(T)) &none                  &none                      &none         &none      &none      &none     &none     &none
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+&none
+#endif
+            >;
+        };
+    };
+};
+
+#if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+&none {
+    #sensor-binding-cells = <0>;
+};
+
+&{/keymap/layer_0} {
+    sensor-bindings = <&none &none &hires_dial_scroll 1 1>;
+};
+
+&{/keymap/layer_1} {
+    sensor-bindings = <&none &none &hires_dial_hscroll 1 1>;
+};
+
+&{/keymap/layer_2} {
+    sensor-bindings = <&none &none &none>;
+};
+
+&{/keymap/layer_3} {
+    sensor-bindings = <&none &none &none>;
+};
+
+&{/keymap/layer_4} {
+    sensor-bindings = <&none &none &none>;
+};
+
+&{/keymap/layer_5} {
+    sensor-bindings = <&none &none &none>;
+};
+
+&{/keymap/layer_6} {
+    sensor-bindings = <&none &none &none>;
+};
+#endif
