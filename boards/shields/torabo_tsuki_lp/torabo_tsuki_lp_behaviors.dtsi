@@ -8,201 +8,234 @@
 
  /* ================= Combo (20 slots) ================= */
 
+    /* UI Combo 1: pos 17, 29, 5 -> Bluetooth Clear Selected Profile (timeout 25ms, layer mask 4) */
     bt_clear: bt_clear {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <0>;
     // target-role = "keyboard-left";
-        default-key-positions = <28 29>;
-        default-timeout-ms = <50>;
+        default-key-positions = <17 29 5>;
+        default-timeout-ms = <25>;
         default-layer-mask = <4>;
         default-binding = <&bt BT_CLR>;
         default-release-mode = <0>;
     };
+
+    /* UI Combo 2: pos 5, 4 -> ( */
     combo_slot1: combo_slot1 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <1>;
     // target-role = "keyboard-left";
+        default-key-positions = <5 4>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp LPAR>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 3: pos 16, 17 -> [ */
     combo_slot2: combo_slot2 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <2>;
     // target-role = "keyboard-left";
+        default-key-positions = <16 17>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp LBKT>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 4: pos 20, 21 -> : */
     combo_slot3: combo_slot3 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <3>;
     // target-role = "keyboard-left";
+        default-key-positions = <20 21>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp COLON>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 5: pos 18, 19 -> ] */
     combo_slot4: combo_slot4 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <4>;
     // target-role = "keyboard-left";
+        default-key-positions = <18 19>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp RBKT>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 6: pos 7, 8 -> F7 */
     combo_slot5: combo_slot5 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <5>;
     // target-role = "keyboard-left";
+        default-key-positions = <7 8>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp F7>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 7: pos 33, 34 -> F10 */
     combo_slot6: combo_slot6 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <6>;
     // target-role = "keyboard-left";
+        default-key-positions = <33 34>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp F10>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 8: pos 29, 28 -> { */
     combo_slot7: combo_slot7 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <7>;
     // target-role = "keyboard-left";
+        default-key-positions = <29 28>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp LBRC>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 9: pos 32, 33 -> } */
     combo_slot8: combo_slot8 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <8>;
     // target-role = "keyboard-left";
+        default-key-positions = <32 33>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp RBRC>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 10: pos 3, 4 -> @ */
     combo_slot9: combo_slot9 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <9>;
     // target-role = "keyboard-left";
+        default-key-positions = <3 4>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp AT>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 11: pos 27, 28 -> F2 */
     combo_slot10: combo_slot10 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <10>;
     // target-role = "keyboard-left";
+        default-key-positions = <27 28>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp F2>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 12: pos 6, 7 -> ) */
     combo_slot11: combo_slot11 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <11>;
     // target-role = "keyboard-left";
+        default-key-positions = <6 7>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp RPAR>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 13: pos 8, 9 -> Delete */
     combo_slot12: combo_slot12 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <12>;
     // target-role = "keyboard-left";
+        default-key-positions = <8 9>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp DEL>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 14: pos 3, 2 -> Delete */
     combo_slot13: combo_slot13 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <13>;
     // target-role = "keyboard-left";
+        default-key-positions = <3 2>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp DEL>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 15: pos 14, 15 -> Enter */
     combo_slot14: combo_slot14 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <14>;
     // target-role = "keyboard-left";
+        default-key-positions = <14 15>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp ENTER>;
+        default-release-mode = <0>;
     };
+
+    /* UI Combo 16: pos 26, 27 -> Backspace */
     combo_slot15: combo_slot15 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <15>;
     // target-role = "keyboard-left";
+        default-key-positions = <26 27>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp BSPC>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 17: pos 1, 2 -> None */
     combo_slot16: combo_slot16 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <16>;
     // target-role = "keyboard-left";
+        default-key-positions = <1 2>;
+        default-timeout-ms = <50>;
+        default-layer-mask = <0>;
+        default-binding = <&none>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 18: pos 9, 10 -> None */
     combo_slot17: combo_slot17 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <17>;
     // target-role = "keyboard-left";
+        default-key-positions = <9 10>;
+        default-timeout-ms = <50>;
+        default-layer-mask = <0>;
+        default-binding = <&none>;
+        default-release-mode = <0>;
     };
 
+    /* UI Combo 19: 未使用 */
     combo_slot18: combo_slot18 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <18>;
     // target-role = "keyboard-left";
     };
 
+    /* UI Combo 20: 未使用 */
     combo_slot19: combo_slot19 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <19>;
     // target-role = "keyboard-left";
-    };
-
-    /* ================= Tap Dance (12 slots) ================= */
-    td_slot0: td_slot0 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <0>;
-        target-role = "keyboard-left";
-    };
-    td_slot1: td_slot1 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <1>;
-        target-role = "keyboard-left";
-    };
-    td_slot2: td_slot2 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <2>;
-        target-role = "keyboard-left";
-    };
-    td_slot3: td_slot3 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <3>;
-        target-role = "keyboard-left";
-    };
-    td_slot4: td_slot4 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <4>;
-        target-role = "keyboard-left";
-    };
-    td_slot5: td_slot5 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <5>;
-        target-role = "keyboard-left";
-    };
-    td_slot6: td_slot6 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <6>;
-        target-role = "keyboard-left";
-    };
-    td_slot7: td_slot7 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <7>;
-        target-role = "keyboard-left";
-    };
-    td_slot8: td_slot8 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <8>;
-        target-role = "keyboard-left";
-    };
-    td_slot9: td_slot9 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <9>;
-        target-role = "keyboard-left";
-    };
-    td_slot10: td_slot10 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <10>;
-        target-role = "keyboard-left";
-    };
-    td_slot11: td_slot11 {
-        compatible = "sekigon,dynamic-behavior-tap-dance";
-        #binding-cells = <0>;
-        slot-index = <11>;
-        target-role = "keyboard-left";
     };
 
     /* ================= Macro (8 slots) ================= */
