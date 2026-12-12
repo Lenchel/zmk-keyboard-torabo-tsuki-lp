@@ -4,6 +4,7 @@
     dynamic_encoder_behavior: dynamic_encoder_behavior {
         compatible = "sekigon,dynamic-behavior-runtime-encoder";
         #binding-cells = <0>;
+        status = "disabled";
     };
 
     pointer_encoder_x: pointer_encoder_x {
