@@ -1,1 +1,2 @@
+#define TORABO_TSUKI_LP_INPUT_HIRES_DIAL
 #include "keymap.keymap"
