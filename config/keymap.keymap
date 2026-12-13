@@ -82,8 +82,8 @@
             bindings = <
 &none      &none      &none     &none     &none     &none                                                                 &none         &none      &none      &none     &none     &none
 &nl_mode 2 &kp KP_DOT &kp KP_N7 &kp KP_N8 &kp KP_N9 &none                                                                 &kp KP_NUM    &kp KP_N7  &kp KP_N8  &kp KP_N9 &kp KP_DOT &none
-&kp COLON  &kp KP_MINUS &kp KP_N4 &kp KP_N5 &kp KP_N6 &kp KP_SLASH &none                     &none                      &kp KP_SLASH  &kp KP_N4  &kp KP_N5  &kp KP_N6 &kp KP_SLASH &kp COLON
-&kp LSHFT  &kp KP_PLUS &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_MULTIPLY &trans                   &trans                     &kp KP_MULTIPLY &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_MULTIPLY &kp RSHFT
+&kp COLON  &kp KP_MINUS &kp KP_N4 &kp KP_N5 &kp KP_N6 &kp KP_SLASH &none                     &none                      &kp KP_SLASH  &kp KP_N4  &kp KP_N5  &kp KP_N6 &kp KP_MINUS &kp COLON
+&kp LSHFT  &kp KP_PLUS &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_MULTIPLY &trans                   &trans                     &kp KP_MULTIPLY &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_PLUS &kp RSHFT
 &kp LCTRL  &none      &kp KP_N0 &kp KP_DOT &mo 1    &mo 4        &lt 6 SPACE                 &mt LSHFT RET              &kp KP_N0     &trans     &none      &none     &none      &kp RCTRL
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
@@ -99,7 +99,7 @@
 &none      &none      &none     &none     &none     &none                                                                 &none         &none      &none      &none     &none     &none
 &trans     &kp EXCL   &kp AT    &kp HASH  &kp DLLR  &kp PRCNT                                                             &kp CARET     &kp AMPS   &kp ASTRK  &kp LPAR  &kp RPAR  &kp PIPE
 &kp LC(Q)  &kp LC(A)  &kp LC(S) &kp LC(D) &kp LC(F) &kp LC(U)    &none                       &none                      &kp BSPC      &kp DEL    &kp UP     &none     &none     &trans
-&kp LSHFT  &kp LC(Z)  &kp LC(X) &kp LC(C) &kp LC(V) &kp LC(B)    &kp LC(V)                   &trans                     &none         &kp LEFT   &kp DOWN   &kp RIGHT &none     &none
+&kp LSHFT  &kp LC(Z)  &kp LC(X) &kp LC(C) &kp LC(V) &kp LC(B)    &none                   &trans                     &none         &kp LEFT   &kp DOWN   &kp RIGHT &none     &none
 &kp LCTRL  &trans     &trans    &trans    &kp LC(LS(R)) &kp LC(LS(T)) &kp LC(LS(V))        &trans                     &trans        &trans     &none      &none     &out OUT_USB &nl_mode 2
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
@@ -132,12 +132,14 @@
     #sensor-binding-cells = <0>;
 };
 
+/* Layer 0：縦スクロール（分母 8 で 1/8 速度、分子 (-1) で上下反転） */
 &{/keymap/layer_0} {
-    sensor-bindings = <&hires_dial_scroll 1 1>;
+    sensor-bindings = <&hires_dial_scroll 8 (-1)>;
 };
 
+/* Layer 1：横スクロール（分母 8 で 1/8 速度、分子 1 でそのまま） */
 &{/keymap/layer_1} {
-    sensor-bindings = <&hires_dial_hscroll 1 1>;
+    sensor-bindings = <&hires_dial_hscroll 8 1>;
 };
 
 &{/keymap/layer_2} {
@@ -152,8 +154,9 @@
     sensor-bindings = <&none>;
 };
 
+/* Layer 5：Ctrl + 縦スクロールでブラウザ・Excel共通ズーム */
 &{/keymap/layer_5} {
-    sensor-bindings = <&none>;
+    sensor-bindings = <&hires_dial_scroll 8 (-1)>;
 };
 
 &{/keymap/layer_6} {
