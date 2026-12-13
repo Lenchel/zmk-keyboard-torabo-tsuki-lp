@@ -156,7 +156,7 @@
 
 /* Layer 5：Ctrl + 縦スクロールでブラウザ・Excel共通ズーム */
 &{/keymap/layer_5} {
-    sensor-bindings = <&hires_dial_scroll 8 (-1)>;
+    sensor-bindings = <&hires_dial_scroll 32 (-1)>;
 };
 
 &{/keymap/layer_6} {
