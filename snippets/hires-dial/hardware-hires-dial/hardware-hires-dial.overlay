@@ -27,7 +27,7 @@
 
         dial-button {
             kscan = <&hires_dial_button_kscan>;
-            row-offset = <2>;
+            row-offset = <3>;
             col-offset = <5>;
         };
     };
