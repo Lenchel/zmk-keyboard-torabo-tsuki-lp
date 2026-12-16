@@ -6,7 +6,7 @@ manifest:
       url-base: https://github.com/sekigon-gonnoc
   projects:
     - name: zmk
-      url: https://github.com/sekigon-gonnoc/zmk
+      url: https://github.com/Lenchel/zmk/
       revision: v0.4+nemu-link
       import: app/west.yml
     - name: zmk-feature-nemu-link
