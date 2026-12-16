@@ -224,18 +224,28 @@
         default-release-mode = <0>;
     };
 
-    /* UI Combo 19: 未使用 */
+    /* UI Combo 19: pos 15, 16 -> LANG2 (英数) */
     combo_slot18: combo_slot18 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <18>;
     // target-role = "keyboard-left";
+        default-key-positions = <15 16>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp LANG2>;
+        default-release-mode = <0>;
     };
 
-    /* UI Combo 20: 未使用 */
+    /* UI Combo 20: pos 19, 20 -> LANG1 (かな) */
     combo_slot19: combo_slot19 {
         compatible = "sekigon,dynamic-combo-slot";
         slot-index = <19>;
     // target-role = "keyboard-left";
+        default-key-positions = <19 20>;
+        default-timeout-ms = <25>;
+        default-layer-mask = <0>;
+        default-binding = <&kp LANG1>;
+        default-release-mode = <0>;
     };
 
     /* ================= Macro (8 slots) ================= */
